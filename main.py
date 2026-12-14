@@ -27,7 +27,7 @@ Exits: full take-profit at +65%, a 45% scale-out at +34% (once), a
 
 Guardrail: round trips (>=0.01 SOL) on >=20 coins. Main trades count
   first; only if distinct completed + in-flight coins lag a pace line
-  reaching 26 coins by 36k elapsed slots does one sequential 0.015 SOL
+  reaching 28 coins by 36k elapsed slots does one sequential 0.015 SOL
   probe at a time run on a liquid, recently traded, creator-still-in
   curve, sold as soon as its fill lands.
 
@@ -97,7 +97,7 @@ WHALE_SELL_FRAC = 0.06
 # --- session / guardrail (6h window is roughly 100k slots) ---
 STOP_ENTRIES_AFTER = 90_000
 FLATTEN_AFTER = 96_000
-TARGET_COINS = 26
+TARGET_COINS = 28
 PACE_SLOTS = 36_000
 PROBE_SOL = 0.015
 PROBE_MIN_RQ_SOL = 10.0
